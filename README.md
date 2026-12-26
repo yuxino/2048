@@ -1,28 +1,36 @@
 # 2048
 
-一个基于 Vue 2 实现的 2048 网页游戏。
+**English** · [简体中文](README.zh-CN.md)
 
-项目将棋盘状态、移动合并逻辑和输入处理拆分为独立模块，并使用 Vue 负责界面渲染与状态展示。
+Play 2048 in your browser. Move the tiles with the arrow keys or WASD, or swipe on a touchscreen.
 
-## 预览
+Vue 2 renders the board. Separate modules manage the grid, move and merge tiles, and handle keyboard and touch input.
+
+<a name="预览"></a>
+
+## Preview
 
 ![2048](./media/preview.png)
 
-## 技术栈
+<a name="技术栈"></a>
+
+## Tech stack
 
 - Vue 2
 - JavaScript
 - Sass
 - Webpack
 
-## 本地运行
+<a name="本地运行"></a>
+
+## Run locally
 
 ```bash
 npm install
 npm run dev
 ```
 
-生产构建：
+## Build for production
 
 ```bash
 npm run build
